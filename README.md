@@ -4,7 +4,7 @@
 Welcome to my GitHub portfolio!
 
 I am interested in software engineering,
-AI engineering, and building real-world
+AI /ML engineering, and building real-world
 technology projects.
 
 ## 🤖 AI Engineering
@@ -12,30 +12,26 @@ technology projects.
 Projects involving Large Language Models,
 AI applications, and intelligent systems.
 
-- [AI Chatbot](YOUR_REPOSITORY_LINK)
-- [LLM Applications](YOUR_REPOSITORY_LINK)
-- [RAG Projects](YOUR_REPOSITORY_LINK)
-- [AI Agents](YOUR_REPOSITORY_LINK)
+- [Magic AI AI Chatbot and Assistant](https://github.com/mengety/MagicAI-AI-Chatbot-and-Assitant)
 
 ## 💻 Full-Stack Development
 
 Projects involving frontend and backend
 development.
 
-- [Task Management App](YOUR_REPOSITORY_LINK)
-- [E-commerce Application](YOUR_REPOSITORY_LINK)
-- [Blog Application](YOUR_REPOSITORY_LINK)
+- [Addis Ababa University Frontend Portal](https://github.com/mengety/Addis-Ababa-University-Student-Portal)
 
 ## 🧠 Machine Learning
 
 Projects involving machine learning
 algorithms and predictive models.
 
-- [House Price Prediction](YOUR_REPOSITORY_LINK)
-- [Customer Churn Prediction](YOUR_REPOSITORY_LINK)
+- [Spam Filter App](https://github.com/mengety/Spam-Ham-Email-Filter-Detector-app)
+- [House Price Prediction Model](https://github.com/mengety/House-Price-Prediction-model)
+- [AML Cross Border Project](https://github.com/mengety/aml-cross-border-project)
 
 ## 🛠️ Technologies
-
+#### Full-stack Tech-Stack
 - Python
 - JavaScript
 - React
@@ -43,9 +39,18 @@ algorithms and predictive models.
 - PostgreSQL
 - Git and GitHub
 
+#### Machine Learning Tech-Stack
+- NumPy
+- Pandas
+- Sklearn
+- matplotlib
+- Streamlit
+
+
 ## 📚 Currently Learning
 
 - LLM Engineering
 - Retrieval-Augmented Generation
-- Full-Stack Development
+- Intemedite and Advanced Statistical ML Algotithms
+- Deep learning
 - AI Agents
